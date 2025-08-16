@@ -1,0 +1,19 @@
+{
+  "url": "https://expertsinpethealth.co/usa-vsl-gh-nb-cm-sh-dl-006-3?region={region}&city={city}&mcid={externalid}&vcid={clickid}&trackingid=g5mgbdf1leu4duhh&cpc=0.0062&campaignid=3849982&network=mediago&pubid=${PUBLISHER_ID}&trackingidpubname=Mediago&adid=24826088&adtitle=Cesar+Millan+Reveals+What+Honey+Does+to+Your+Aging+Dog&adv=adv2m&contentid=${CONTENT_ID}&siteid=048735&placementid=${PLACEMENT_ID}&cpid=067b8dc7-7abb-4240-a4ae-c971c35cf768&lpid=f66fbce8-1922-42f2-ad6d-7acd8587aa29",
+  "timestamp": "2025-08-15 18:02:26",
+  "capture_method": "realtime_snapshot_v2",
+  "total_duration": 70.11779141426086,
+  "resources_discovered": 84,
+  "resources_downloaded": 26,
+  "download_total_size": 7470932,
+  "network_requests": 84,
+  "failed_requests": 33,
+  "console_messages": 29,
+  "html_size": 179100,
+  "download_success_rate": 30.952380952380953,
+  "realtime_features": {
+    "path_mappings": 26,
+    "immediate_downloads": 26,
+    "filter_tracking_pixels": true
+  }
+}
